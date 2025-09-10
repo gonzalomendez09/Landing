@@ -1,4 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
+/* menu hamburgesa*/
 const hamburgerButton = document.querySelector(".hamburger-button");
 const mobileMenu = document.querySelector(".mobile-menu");
 
